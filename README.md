@@ -10,7 +10,7 @@ Using sequential orchestration, MCP integration, and Agent-to-Agent communicatio
 
 ## Learning Objectives 🎯
 
-By participating in this hackathon, you will learn how to:
+By participating in this hackathon, you will leaddrn how to:
 
 - **Master Microsoft Agent Framework** using the new enterprise-grade SDK for building, orchestrating, and deploying sophisticated AI agents with sequential workflows and multi-agent systems.
 - **Build Specialized Compliance Agents** (Customer Data, Risk Analyzer, Compliance Reporter) with advanced prompt engineering, tool integration, and persistent memory capabilities.
